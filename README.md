@@ -152,7 +152,8 @@ The TDA5051 powerline modem on the JARViE demo boards provides a representation 
 
 <a name="Powerline_Communications_Spectrum"></a>
 ## PLC Coupling Filter Gain Response
-Gain response for the PLC coupling filter on all JARViE boards. Reference is 0dB. BW was determined at -3dB points. 
+Gain response for the PLC coupling filter on all JARViE boards. Reference is 0dB. BW was determined at -3dB points. Freq_Low = 67.397 kHz, Freq_High = 195.25 kHz, BW = Freq_High - Freq_Low = 127.86 KHz
+
 ![PLC_Coupling_Filer_Gain_Repsonse](https://github.com/DudeYarvie/JARViE_Home_Automation_Modem/blob/master/Reference%20Docs/Pics/PLC_Coupling_Filter_Gain_Response.png)
 
 ## Powerline Communications Spectrum
