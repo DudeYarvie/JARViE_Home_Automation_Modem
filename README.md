@@ -151,6 +151,10 @@ The TDA5051 powerline modem on the JARViE demo boards provides a representation 
 # Electrical Specifications
 
 <a name="Powerline_Communications_Spectrum"></a>
+## PLC Coupling Filter Gain Response
+Gain response for the PLC coupling filter on all JARViE boards. Reference is 0dB. BW was determined at -3dB points. 
+![PLC_Coupling_Filer_Gain_Repsonse](https://github.com/DudeYarvie/JARViE_Home_Automation_Modem/blob/master/Reference%20Docs/Pics/PLC_Coupling_Filter_Gain_Response.png)
+
 ## Powerline Communications Spectrum
 All JARViE boards are set to brodcast powerline communications at 125 kHz. Here's a spectrum capture of a PLM Shahara plugged into a home outlet in North America. Note the signal magnitude at 125 kHz.  Also realize the signal magnitudes at other frequencies relative to the communications frequency.  For good powerline communicaions, the SNR (signl-to-noise ratio) of the communications frequency compared to surrounding frequencies (communications +/- 200 kHz) should be as large as possible. 
 
